@@ -118,7 +118,7 @@ Raspberry Pi v4, at the moment of writing this, has no full KMS driver, because 
 You need to install:
 
 ```
-sudo apt-get install libegl1-mesa-dev libgbm-dev libgles2-mesa-dev
+sudo apt-get install libegl1-mesa-dev libgbm-dev libgles2-mesa-dev libdrm-dev
 ```
 
 Make sure on your `/boot/config.txt` you have the following lines present and uncommented:
