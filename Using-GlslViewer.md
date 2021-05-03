@@ -43,7 +43,7 @@ glslViewer 2D/00_tests/test.frag /dev/video0
 glslViewer 2D/00_tests/test.frag rtsp://wowzaec2demo.streamlock.net/vod/mp4:BigBuckBunny_115k.mov
 ```
 
-In case you want to assign custom names to your textures uniforms you must specify the name with a flag before the texture file. For example to pass the following uniforms `uniform sampled2D imageExample;` and  `uniform vec2 imageExampleResolution;` is defined in this way:
+In case you want to assign custom names to your textures uniforms you must specify the name with a flag before the texture file. For example to pass the following uniforms `uniform sampler2D imageExample;` and  `uniform vec2 imageExampleResolution;` is defined in this way:
 
 ```bash
 glslViewer shader.frag -imageExample image.png
