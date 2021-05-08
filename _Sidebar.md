@@ -1,6 +1,6 @@
 * [Installing](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Installing)
     * [Compiling from Source](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling)
-    * [Audio/Video Support](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling-with-video-support)
+    * [Audio/Video Support](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling-with-Audio-and-Video-support)
 
 
 * [Using GlslViewer](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Using-GlslViewer)
