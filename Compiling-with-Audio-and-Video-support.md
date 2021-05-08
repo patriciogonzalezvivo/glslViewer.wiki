@@ -1,105 +1,91 @@
 Decode videos files, capture devices or streaming URL on the CPU you will need [`libav`](https://libav.org/) dependencies (same libraries behind the amazing FFMPEG). RaspberryPi < 4 can also do GPU decoding (which need no extra dependencies).
 
+# Compiling with AV support
 
-## On **MacOS** CPU video decoding using FFMPEG
+
+### **MacOS** 
 
 Install libav libraries through ffmpeg
 
-```
+```bash
 brew install ffmpeg --build-from-source
 ```
 
 And then compile with the following argument
 
-```
+```bash
 make LIBAV=true
 sudo make install
 ```
 
-Once you compile GlslViewer with LibAV support you can open video files, capture devices and streaming URLs in the same way you load any other image texture. 
-
-```
-glslViewer shader.frag video.mp4
-glslViewer shader.frag rtsp://wowzaec2demo.streamlock.net/vod/mp4:BigBuckBunny_115k.mov
-```
-
-On **MacOS** there is no file representation of the capture devices, for that particular case there is a program argument you can use to load the cards using the AVFoundation id number.
-
-1. First learn what is the id of the capture device you want to load
-
-```
-ffmpeg -f avfoundation -list_devices on
-```
-
-2. Then run glslViewer to load that particular device. In this case it will load the first capture card detected by AVFoundation
-
-```
-glslViewer shader.frag --video 0
-```
-
-To load the audio in from the mic into a texture add the following argument
-
-```
-glslViewer shader.frag --audio
-```
-
-
-## **Linux** CPU video decoding using FFMPEG
+### **Debian Linux** distributions
 
 Install Libav libraries
 
-```
+```bash
 sudo apt install ffmpeg libavcodec-dev libavcodec-extra libavfilter-dev libavfilter-extra libavdevice-dev libavformat-dev libavutil-dev libswscale-dev libv4l-dev libjpeg-dev libpng-dev libtiff-dev
 ```
 
 And then compile with the following argument
 
-```
+```bash
 make LIBAV=true
 sudo make install
 ```
 
-Once you compile GlslViewer with LibAV support you can open video files, capture devices and streaming URLs in the same way you load any other image texture. 
 
+# **audio** stream (mic) as texture
+
+To load the default audio stream from the mic into a texture add the following argument
+
+```bash
+glslViewer shader.frag --audio
 ```
+
+Then you can read the frequency and wave data inside the shader as follow:
+
+```glsl
+float fft = texture2D(u_texN, vec2(uv.x, 0.)).x;
+float vol = texture2D(u_texN, vec2(uv.x, 0.)).y;
+```
+
+# **VIDEO** streams as textures
+
+To load video streams from files (local and remote) just do:
+
+```bash
 glslViewer shader.frag video.mp4
 glslViewer shader.frag rtsp://wowzaec2demo.streamlock.net/vod/mp4:BigBuckBunny_115k.mov
 glslViewer shader.frag /dev/video0
 ```
 
-To load the audio in from the mic into a texture add the following argument
 
+Although we are using ffmpeg for most of the work, video decoding works slightly different depending the OS:
+
+* **MacOS** have some particularites loading the available video cameras because it's done through AVFoundation instead from a device file like `/dev/videoX`. Each video device in AVFoundation have an index number which you can obtain by doing `ffmpeg -f avfoundation -list_devices on'. Then to open that device use the argument ``--video`` follow by the index number of the video camera you want to use. For example:
+
+```bash
+glslViewer shader.frag --video 0
 ```
-glslViewer shader.frag --audio
-```
 
+* On RaspberryPi 4 there is no OpenMAX/MMAL support so all the decoding is done by ffmpeg on the CPU exactly as describe above, which is slow!
 
-## Raspberry Pi GPU Video decoding using OpenMAX/MMAL 
+* On RaspberryPi Zero, 2, 3 and 3+ we use hardware acceleration through OpenMAX for the decoding of H264 files and MMAL to read from RaspberryPi Cameras streams. Both achieve surprisingly fast speeds like 60fps at 1080p!! To open the video camera stream use the `--video` argument (similarly that MacOS) but follow by the desired width, height, fps and rotation: `--video <widthxheight>[xfps][xrotation]`. (note the fps and rotation are optative). For example:
 
-This for the moment only works on all Raspberry Pi models except on RaspberryPi 4 which have a different video chip and drivers. Previous versions to RPi v4 can do GPU decoding of RespberryPi Cameras through MMAL or H264 video files through OpenMax at surprisingly fast speeds like 60fps at 1080p!!
-
-To open the video camera stream use the `--video ...` argument (similarly that MacOS) but follow by the desired width, height, fps and rotation: `--video <widthxheight>[xfps][xrotation]`. (note the fps and rotation are optative)
-
-```
+```bash
 glslViewer examples/2D/00_tests/test.frag --video 1920x1080x30
 ```
 
-To open H264 video files just add the path to it. For the moment it needs to be a raw H264 file (finishing on the `.h264` extension) otherwise will be picked up by the cpu-based ffmpeg decoder (if it's present). 
+To open H264 video files on RaspberryPi zero/2/3/3+ just add the path to it. For the moment it needs to be a raw H264 file (finishing on the `.h264` extension) otherwise will be picked up by the cpu-based ffmpeg decoder (if it's present). 
 
-You can test with the big bunny example present on all Raspbian distributions:
+You can test with the big bunny example shipped on all Raspbian distributions:
 
-```
+```bash
 glslViewer examples/2D/00_tests/test.frag /opt/vc/src/hello_pi/hello_video/test.h264
 ```
 
-Or convert a your own file using ffmpeg:
+You can convert any video file to H264 using ffmpeg in the following way:
 
-```
+```bash
 ffmpeg -i test.mp4 -vcodec copy -an -bsf:v h264_mp4toannexb test.h264
-```
-
-To load the audio in from the mic into a texture add the following argument
-
-```
-glslViewer shader.frag --audio
 ```
