@@ -37,6 +37,12 @@ ffmpeg -f avfoundation -list_devices on
 glslViewer shader.frag --video 0
 ```
 
+To load the audio in from the mic into a texture add the following argument
+
+```
+glslViewer shader.frag --audio
+```
+
 
 ## **Linux** CPU video decoding using FFMPEG
 
@@ -59,6 +65,12 @@ Once you compile GlslViewer with LibAV support you can open video files, capture
 glslViewer shader.frag video.mp4
 glslViewer shader.frag rtsp://wowzaec2demo.streamlock.net/vod/mp4:BigBuckBunny_115k.mov
 glslViewer shader.frag /dev/video0
+```
+
+To load the audio in from the mic into a texture add the following argument
+
+```
+glslViewer shader.frag --audio
 ```
 
 
@@ -84,4 +96,10 @@ Or convert a your own file using ffmpeg:
 
 ```
 ffmpeg -i test.mp4 -vcodec copy -an -bsf:v h264_mp4toannexb test.h264
+```
+
+To load the audio in from the mic into a texture add the following argument
+
+```
+glslViewer shader.frag --audio
 ```
