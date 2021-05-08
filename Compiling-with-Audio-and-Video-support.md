@@ -15,7 +15,7 @@ make LIBAV=true
 sudo make install
 ```
 
-### **Debian Linux** distributions
+### **Linux** (debian-based distributions)
 
 Install Libav libraries
 
