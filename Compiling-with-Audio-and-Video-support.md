@@ -1,3 +1,5 @@
+This documentation is assuming you already follow the steps on [how to compile from source](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling) and now you are interested on adding the Audio/Video experimental features.
+
 ### **MacOS** 
 
 Install libav libraries through ffmpeg
