@@ -31,7 +31,7 @@ sudo make install
 ```
 
 
-# **audio** stream (mic) as texture
+# **AUDIO** stream as texture
 
 To load the default audio stream from the mic into a texture add the following argument
 
