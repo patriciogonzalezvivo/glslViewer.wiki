@@ -1,8 +1,3 @@
-Decode videos files, capture devices or streaming URL on the CPU you will need [`libav`](https://libav.org/) dependencies (same libraries behind the amazing FFMPEG). RaspberryPi < 4 can also do GPU decoding (which need no extra dependencies).
-
-# Compiling with AV support
-
-
 ### **MacOS** 
 
 Install libav libraries through ffmpeg
