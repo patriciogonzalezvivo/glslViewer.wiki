@@ -178,16 +178,6 @@ make
 make install
 ```
 
-
-
-Alternativelly there is a [Homebrew](https://brew.sh) formula for glslViewer and its dependencies, but not always have the latest version:
-
-```bash
-brew update
-brew upgrade
-brew install glslviewer
-```
-
 **Note 1**: If `glfw3` was installed before, after running the code above, remove `glfw3` and try:
 
 ```bash
