@@ -166,7 +166,6 @@ Install GLFW dependencies using `brew`:
 ```bash
 brew update
 brew upgrade
-brew tap homebrew/versions
 brew install glfw3 pkg-config
 ```
 
