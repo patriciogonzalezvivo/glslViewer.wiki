@@ -178,6 +178,8 @@ make
 make install
 ```
 
+
+
 Alternativelly there is a [Homebrew](https://brew.sh) formula for glslViewer and its dependencies, but not always have the latest version:
 
 ```bash
@@ -186,7 +188,7 @@ brew upgrade
 brew install glslviewer
 ```
 
-**Important Note** : If `glfw3` was installed before, after running the code above, remove `glfw3` and try:
+**Note 1**: If `glfw3` was installed before, after running the code above, remove `glfw3` and try:
 
 ```bash
 brew install glfw3 pkg-config
@@ -194,6 +196,26 @@ export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
 make
 make install
 ```
+
+**Note 2**: If you are compiling on an Apple Silicon (M1) and getting a compilation error that ends likes `ld: symbol(s) not found for architecture arm64...`. Try compiling GLFW from their repository in the following way
+
+```bash
+# Remove glfw
+brew uninstall glfw
+
+# Build glfw from source
+git clone https://github.com/glfw/glfw.git
+cd glfw
+cmake -DCMAKE_OSX_ARCHITECTURES=arm64 .
+make
+sudo make install
+
+# Build glslViewer from source
+cd ../glslViewer
+make
+make install
+```  
+
 
 ### F. Compiling on Windows
 
