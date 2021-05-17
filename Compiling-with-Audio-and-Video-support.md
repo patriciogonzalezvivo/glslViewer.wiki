@@ -33,18 +33,14 @@ sudo make install
 
 # **AUDIO** stream as texture
 
-To load the default audio stream from the mic into a texture add the following argument
+You can load real-time audio data (buit-in mic, monitor output, external audio device) as texture by selecting "capture device id", example:
 
 ```bash
-glslViewer shader.frag --audio
+glslViewer shader_audio.frag --audio 0
 ```
 
-Then you can read the frequency and wave data inside the shader as follow:
+Where 0 is capture device id. All available capture devices are listed with --audio parameter. If id is not provided, system default one will be used. It's possible to fetch frequency spectrum data and wave data from the texture. To do so, please refer to this example shader: `examples/2D/00_tests/test_audio.frag`
 
-```glsl
-float fft = texture2D(u_texN, vec2(uv.x, 0.)).x;
-float vol = texture2D(u_texN, vec2(uv.x, 0.)).y;
-```
 
 # **VIDEO** streams as textures
 
