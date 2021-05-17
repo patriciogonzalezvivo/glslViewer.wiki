@@ -58,17 +58,23 @@ Beside for texture uniforms other arguments can be add to `glslViewer`:
 * `-w <pixels>` or `--width <pixels>`  set the width of the billboard
 * `-h <pixels>` or `--height <pixels>` set the height of the billboard
 
+* `--headless` headless rendering. Very useful for making images or benchmarking.
+
+* `--life-coding` or `-l` open glslViewer on live-codeing mode. In the RaspberryPi will draw the viewport in a 500x500 billboard on the top right corner of the screen that let you see the code and the shader at the same time. While in MacOS and Linux will display the windows always-on-top (this requires GLFW 3.2).
+
+* `--fullscreen` or `-f` open glslViewer in fullscreen 
+
+* `--screensaver` or  `-ss` run in screensaver mode (fullscreen mode and any mouse or key event will exit)
+
+* `--holoplay <0/1/2>` open glslViewer on a Looking Glass holo display in different levels of definition
+
+* `--nocursor` hides the cursor
+
+* `--fxaa` adds a FXAA as postprocessing filter
+
 * `-e <command>` execute [command](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Using-GlslViewer#console-in-commands) when start. Multiple `-e` flags can be chained
 
 * `-E <command>` execute [command](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Using-GlslViewer#console-in-commands) then exit
-
-* `-l` in the RaspberryPi will draw the viewport in a 500x500 billboard on the top right corner of the screen that let you see the code and the shader at the same time. While in MacOS and Linux will display the windows always-on-top (this requires GLFW 3.2).
-
-* `-f` run in fullscreen mode
-
-* `-ss` run in screensaver mode (fullscreen mode and any mouse or key event will exit)
-
-* `--headless` headless rendering. Very useful for making images or benchmarking.
 
 * `-p <OSC_LISTENTING_PORT>` listen for OSC commands
 
@@ -76,11 +82,19 @@ Beside for texture uniforms other arguments can be add to `glslViewer`:
 
 * `-D<KEYWORD>` add system `#define`s directly from the console argument
 
+* `-vFlip` all textures after will be flipped vertically
+
+* `--video <video_device_number>`
+
+* `--audio <capture_device_id>`
+
 * `-<texture_uniform_name> <texture>.(png|jpg|hdr)` add textures associated with different `uniform sampler2D` names
 
 * `-c <environmental_map>.(png/jpg/hdr)` load a environmental map (cubemap or sphericalmap) 
 
-* `-vFlip` all textures after will be flipped vertically
+* `-C <enviromental_map>.(png/tga/jpg/bmp/psd/gif/hdr)` load a environmental map as cubemap
+
+* `-sh <enviromental_map>.(png/tga/jpg/bmp/psd/gif/hdr)] - load a environmental map as spherical harmonics array`
 
 * `-v` or `--version` return glslViewer version
 
