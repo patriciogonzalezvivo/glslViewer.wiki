@@ -49,15 +49,6 @@ In case you want to assign custom names to your textures uniforms you must speci
 glslViewer shader.frag -imageExample image.png
 ```
 
-You can also use real-time audio data (buit-in mic, monitor output, external audio device) as texture by selecting "capture device id", example:
-
-```bash
-glslViewer shader_audio.frag --audio 0
-```
-
-Where `0` is capture device id. All available capture devices are listed with `--audio` parameter. If id is not provided, system default one will be used. It's possible to fetch frequency spectrum data and wave data from the texture. To do so, please refer to this example shader: `examples/2D/00_tests/test_audio.frag`.
-
-
 ## 4. Other arguments
 
 Beside for texture uniforms other arguments can be add to `glslViewer`:
