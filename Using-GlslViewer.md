@@ -86,7 +86,7 @@ Beside for texture uniforms other arguments can be add to `glslViewer`:
 
 * `--video <video_device_number>`
 
-* `--audio <capture_device_id>`
+* `--audio <capture_device_id>` open audio capture device allocated as sampler2D texture. If id is not selected, default will be used
 
 * `-<texture_uniform_name> <texture>.(png|jpg|hdr)` add textures associated with different `uniform sampler2D` names
 
