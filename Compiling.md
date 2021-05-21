@@ -220,7 +220,7 @@ git clone https://github.com/patriciogonzalezvivo/glslViewer.git
 git submodule update --init
 ```
 
-* Download [PreMake 5.0](https://github.com/premake/premake-core/releases)
+* Download [PreMake 5.0](https://premake.github.io/download)
 * Extract `premake.exe` in the `glslViewer/` folder
 * Run: 
 ```
