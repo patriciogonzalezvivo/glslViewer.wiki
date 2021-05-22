@@ -1,36 +1,5 @@
 This documentation is assuming you already follow the steps on [how to compile from source](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling) and now you are interested on adding the Audio/Video experimental features.
 
-### **MacOS** 
-
-Install libav libraries through ffmpeg
-
-```bash
-brew install ffmpeg --build-from-source
-```
-
-And then compile with the following argument
-
-```bash
-make LIBAV=true
-sudo make install
-```
-
-### **Linux** (debian-based distributions)
-
-Install Libav libraries
-
-```bash
-sudo apt install ffmpeg libavcodec-dev libavcodec-extra libavfilter-dev libavfilter-extra libavdevice-dev libavformat-dev libavutil-dev libswscale-dev libv4l-dev libjpeg-dev libpng-dev libtiff-dev
-```
-
-And then compile with the following argument
-
-```bash
-make LIBAV=true
-sudo make install
-```
-
-
 # **AUDIO** stream as texture
 
 You can load real-time audio data (buit-in mic, monitor output, external audio device) as texture by selecting "capture device id", example:
@@ -51,7 +20,6 @@ glslViewer shader.frag video.mp4
 glslViewer shader.frag rtsp://wowzaec2demo.streamlock.net/vod/mp4:BigBuckBunny_115k.mov
 glslViewer shader.frag /dev/video0
 ```
-
 
 Although we are using ffmpeg for most of the work, video decoding works slightly different depending the OS:
 
