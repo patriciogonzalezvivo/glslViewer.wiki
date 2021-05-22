@@ -20,7 +20,7 @@ This is particularly useful when compiling for the RaspberryPi because you can c
 This also means unless you are in a Raspberry Pi 3 or under, you will need to install some dependencies:
 * GLFW
 * GBM: only for RaspberryPi 4 
-* FFMPEG: read more about this in "[compiling with video support](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling-with-video-support)" only if you want support for videos
+* FFMPEG (libav)
 
 The following are the different steps depending on your OS: 
 
@@ -39,9 +39,11 @@ The following are the different steps depending on your OS:
 You can choose to install the GLFW 3 library using the package manager:
 
 ```bash
-sudo apt-get update
-sudo apt-get upgrade
-sudo apt-get install libglfw3-dev
+sudo apt update
+sudo apt upgrade
+sudo apt install libglfw3-dev
+sudo apt install ffmpeg libavcodec-dev libavcodec-extra libavfilter-dev libavfilter-extra libavdevice-dev libavformat-dev libavutil-dev libswscale-dev libv4l-dev libjpeg-dev libpng-dev libtiff-dev
+
 ```
 
 But, in Ubuntu 18.04 is recommended to compile GLFW3 from source:
@@ -49,7 +51,9 @@ But, in Ubuntu 18.04 is recommended to compile GLFW3 from source:
 ```bash
 sudo apt-get update
 sudo apt-get upgrade
+sudo apt-get install ffmpeg libavcodec-dev libavcodec-extra libavfilter-dev libavfilter-extra libavdevice-dev libavformat-dev libavutil-dev libswscale-dev libv4l-dev libjpeg-dev libpng-dev libtiff-dev
 sudo apt-get install cmake xorg-dev libglu1-mesa-dev
+
 cd ~
 git clone https://github.com/glfw/glfw.git
 cd glfw
@@ -72,8 +76,8 @@ sudo make install
 Install the GLFW 3 library, build tools are already included in the base install.
 
 ```bash
-sudo dnf install mesa-libGLU-devel glfw-devel libXi-devel gcc-c++ libXxf86vm-devel
-sudo yum install libXdamage-devel
+sudo dnf install mesa-libGLU-devel glfw-devel libXi-devel gcc-c++ libXxf86vm-devel ffmpeg ffmpeg-devel
+sudo yum install libXdamage-devel 
 ```
 
 Download the glslViewer code, compile and install:
@@ -87,13 +91,7 @@ sudo make install
 
 ## C. Compiling for RaspberryPi (with GLFW, GBM or VC)
 
-Although you can install GlslViewer from `apt` they are usually outdated:
-
-```bash
-sudo apt-get install glslviewer
-```
-
-So I highly recommend compiling from source with one of the following options.
+Although you can install GlslViewer from `apt` they are usually outdated that's why it's highly recommend compiling from source with one of the following options. It's important to know that libav support is disable by default if you are interested loading videos you will need to add `LIBAV=true` to your make routine.
 
 ### C.a Compiling `glwf` to run on a X11 windows system on RaspberryPi
 
@@ -144,7 +142,7 @@ sudo make install
 Install GLFW dependencies
 
 ```bash
-sudo pacman -S glu glfw-x11
+sudo pacman -S glu glfw-x11 ffmpeg
 ```
 
 Then download, compile and install:
@@ -167,6 +165,7 @@ Install GLFW dependencies using `brew`:
 brew update
 brew upgrade
 brew install glfw3 pkg-config
+brew install ffmpeg --build-from-source
 ```
 
 Then download, compile and install:
