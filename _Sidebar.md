@@ -1,7 +1,6 @@
 * [Installing](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Installing)
     * [Compiling from Source](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling)
 
-
 * [Using GlslViewer](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Using-GlslViewer)
     * [Loading a single Fragment shader](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Using-GlslViewer#1-loading-a-single-fragment-shader)
     * [Loading geometry and a vertex shader](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Using-GlslViewer#2-loading-geometry-and-a-vertex-shader)
