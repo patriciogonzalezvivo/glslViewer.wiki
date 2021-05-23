@@ -227,3 +227,14 @@ git submodule update --init
 ```
 * Open the generated project (`glslViewer.sln`) with Visual Studio 2019
 * Compile and run
+
+* To be able to run glslViewer directly from Powershell you will need to add glslViewer to your Windows PATH.
+* Using windows menu search "Edit the system environment variables" this will open that section of the control panels.
+* Click the button Environment Variables at the bottom.
+* In the edit system variables list select "Path" and click Edit.
+* Click the New button on the right and add glslViewer to Path.  Whish is the path to the compiled application in your glslViewer folder. 
+```
+C:\(YourFileSystem)\glslViewer\bin\(version x32 or x64)\Release
+
+```
+
