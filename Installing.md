@@ -1,3 +1,7 @@
+# MACOS and Windows 
+
+For the moment you will need to compile it from source following the instructions [here](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling)
+
 # LINUX
 
 ## Installing through PPA repository
