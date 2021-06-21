@@ -156,6 +156,8 @@ u_myVec3,0.0,0.5,0.0
 
 * `reload[,<filename>]`             reload one or all files
 
+* 'reset'                           resets the elapsed timestamp to zero
+
 * `update`                          force all uniforms to be updated
 
 * `fullFps[,on|off]`                go to full FPS or not
