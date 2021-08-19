@@ -84,6 +84,8 @@ Beside for texture uniforms other arguments can be add to `glslViewer`:
 
 * `-vFlip` all textures after will be flipped vertically
 
+* `--fps <fps>` fix your frames per seconds to a specific rate
+
 * `--video <video_device_number>` open video device allocated wit that particular id
 
 * `--audio <capture_device_id>` open audio capture device allocated as sampler2D texture. If id is not selected, default will be used
