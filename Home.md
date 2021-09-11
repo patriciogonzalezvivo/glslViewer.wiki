@@ -7,7 +7,8 @@ What is GlslViewer? Following the [Model/View/Control paradigm](https://en.wikip
 And which you can **control** view:
 
 - [console IN commands](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Using-GlslViewer#console-in-commands)
-- [OSC commands](https://github.com/patriciogonzalezvivo/glslViewer/wiki/OSC-calls)
+- [OSC commands](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Using-GlslViewer#osc-commands)
+
 
 Through this commands you can **control** mostly:
 
