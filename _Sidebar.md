@@ -9,7 +9,7 @@
     * [Audio and video Textures](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Audio-and-Video-Textures)
     * [Other arguments](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Using-GlslViewer#4-other-arguments)
     * [Console IN commands](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Using-GlslViewer#console-in-commands)
-    * [OSC calls](https://github.com/patriciogonzalezvivo/glslViewer/wiki/OSC-calls)
+    * [OSC commands](https://github.com/patriciogonzalezvivo/glslViewer/wiki/OSC-calls)
 
 * Convention: 
     * [Defines](https://github.com/patriciogonzalezvivo/glslViewer/wiki/GlslViewer-DEFINES)
