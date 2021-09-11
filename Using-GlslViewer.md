@@ -279,11 +279,11 @@ So if you want to set the value of a `uniform float u_value` you can send an OSC
 
 ```
 /u/value 0.5
-``
+```
 
 or
 
-``
+```
 /u_value 0.5
 ```
 
