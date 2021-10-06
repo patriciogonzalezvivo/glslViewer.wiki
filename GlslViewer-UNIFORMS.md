@@ -42,7 +42,7 @@
 
 * `uniform sampler2D u_buffer[number]`: extra buffers containing forked the `BUFFER_[number]` subshaders. [learn more about this here](https://github.com/patriciogonzalezvivo/glslViewer/wiki/GlslViewer-DEFINES#buffers-and-render-passes)
 
-![](https://github.com/patriciogonzalezvivo/glslViewer/blob/main/.github/images/control.gif)
+![](https://github.com/patriciogonzalezvivo/glslViewer/blob/main/.github/images/buffers.gif)
 
 Only on 3D scenes (when you load a geometry)
 
