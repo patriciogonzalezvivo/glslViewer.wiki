@@ -1,7 +1,3 @@
-# MACOS and Windows 
-
-For the moment you will need to compile it from source following the instructions [here](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling)
-
 # LINUX
 
 ## Installing through PPA repository
@@ -27,5 +23,11 @@ sudo apt install glslviewer
 * Download the right `.deb` for your system architecture
 * Double click on the downloaded package and install. 
 
+# Install MacOS and Windows 
+
+For the moment you will need to compile it from source following the instructions [here]  
+
+    * [Compile on MacOS](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compile-on-MacOS)
+    * [Compile on Windows](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compile-on-Windows)
 
 
