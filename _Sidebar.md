@@ -1,5 +1,5 @@
 * [Installing](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Installing)
-    * [Compiling from Source](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling)
+    * [Compiling on Linux](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling)
 
 * [Using GlslViewer](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Using-GlslViewer)
     * [Loading a single Fragment shader](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Using-GlslViewer#1-loading-a-single-fragment-shader)
