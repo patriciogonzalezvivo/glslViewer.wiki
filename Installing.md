@@ -1,4 +1,4 @@
-# LINUX
+# Install in LINUX
 
 ## Installing through PPA repository
 
