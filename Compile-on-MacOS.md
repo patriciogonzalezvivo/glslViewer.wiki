@@ -1,7 +1,7 @@
 ## 1. Install dependencies
 
 ```bash
-brew install glfw3 pkg-config
+brew install glfw3 pkg-config liblo
 ```
 
 For video support (using FFMpeg library LIBAV), also do:
