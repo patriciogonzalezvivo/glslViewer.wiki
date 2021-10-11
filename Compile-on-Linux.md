@@ -21,7 +21,7 @@ sudo apt install git cmake xorg-dev libglu1-mesa-dev liblo-dev
 ### RaspberryPi OS (without X11)
 
 ```bash
-sudo apt install git cmake libegl1-mesa-dev libgbm-dev libgles2-mesa-dev
+sudo apt install git cmake libegl1-mesa-dev libgbm-dev libgles2-mesa-dev liblo-dev
 ```
 
 If you are using a Raspberry PI 4 make sure on your `/boot/config.txt` you have the following lines present and/or un-commented:
