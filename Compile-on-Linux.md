@@ -3,7 +3,7 @@
 ### Ubuntu 
 
 ```bash
-sudo apt install git cmake xorg-dev libglu1-mesa-dev
+sudo apt install git cmake xorg-dev libglu1-mesa-dev liblo-dev
 ```
 
 For video support (using FFMpeg library LIBAV), also do:
@@ -15,7 +15,7 @@ sudo apt install ffmpeg libavcodec-dev libavcodec-extra libavfilter-dev libavfil
 ### RaspberryPi OS (with X11)
 
 ```bash
-sudo apt install git cmake xorg-dev libglu1-mesa-dev
+sudo apt install git cmake xorg-dev libglu1-mesa-dev liblo-dev
 ```
 
 ### RaspberryPi OS (without X11)
@@ -35,7 +35,7 @@ hdmi_force_hotplug=1
 ### Fedora
 
 ```bash
-sudo dnf install git gcc-c++ cmake mesa-libGLU-devel glfw-devel libXi-devel libXxf86vm-devel 
+sudo dnf install git gcc-c++ cmake mesa-libGLU-devel glfw-devel libXi-devel libXxf86vm-devel liblo-devel
 sudo yum install libXdamage-devel 
 
 ```
@@ -48,7 +48,7 @@ sudo dnf install ffmpeg ffmpeg-devel
 ### Arch 
 
 ```bash
-sudo pacman -S glu glfw-x11
+sudo pacman -S glu glfw-x11 liblo
 ```
 
 For video support (using FFMpeg library LIBAV), also do:
