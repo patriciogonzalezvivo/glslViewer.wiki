@@ -1,9 +1,7 @@
-# Install 
-
 Currently we are working on making the installation process less painful by distributing binaries. 
 Please check if there is one in [releases](https://github.com/patriciogonzalezvivo/glslViewer/releases) that fit your needs.
 
-## Installing on Ubuntu Linux through PPA repository
+### Installing on Ubuntu Linux through PPA repository
 
 By adding this PPA repository you will automatically receive updates to newer versions:
 
