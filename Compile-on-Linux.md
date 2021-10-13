@@ -1,6 +1,6 @@
 ## 1. Install dependencies
 
-### Ubuntu 
+#### Ubuntu 
 
 ```bash
 sudo apt install git cmake xorg-dev libglu1-mesa-dev
@@ -12,19 +12,19 @@ For video support (using FFMpeg library LIBAV), also do:
 sudo apt install ffmpeg libavcodec-dev libavcodec-extra libavfilter-dev libavfilter-extra libavdevice-dev libavformat-dev libavutil-dev libswscale-dev libv4l-dev libjpeg-dev libpng-dev libtiff-dev
 ```
 
-### RaspberryPi OS (with X11)
+#### RaspberryPi OS (with X11)
 
 ```bash
 sudo apt install git cmake xorg-dev libglu1-mesa-dev
 ```
 
-### RaspberryPi OS (without X11)
+#### RaspberryPi OS (without X11)
 
 ```bash
 sudo apt install git cmake libegl1-mesa-dev libgbm-dev libgles2-mesa-dev
 ```
 
-### Fedora
+#### Fedora
 
 ```bash
 sudo dnf install git gcc-c++ cmake mesa-libGLU-devel glfw-devel libXi-devel libXxf86vm-devel
@@ -37,7 +37,7 @@ For video support (using FFMpeg library LIBAV), also do:
 sudo dnf install ffmpeg ffmpeg-devel
 ```
 
-### Arch 
+#### Arch 
 
 ```bash
 sudo pacman -S glu glfw-x11
