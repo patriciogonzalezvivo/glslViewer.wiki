@@ -27,7 +27,7 @@ sudo apt install git cmake libegl1-mesa-dev libgbm-dev libgles2-mesa-dev
 #### Fedora
 
 ```bash
-sudo dnf install git gcc-c++ cmake mesa-libGLU-devel glfw-devel libXi-devel libXxf86vm-devel
+sudo dnf install git gcc-c++ cmake mesa-libGLU-devel libXi-devel libXxf86vm-devel
 sudo yum install libXdamage-devel 
 
 ```
@@ -40,7 +40,7 @@ sudo dnf install ffmpeg ffmpeg-devel
 #### Arch 
 
 ```bash
-sudo pacman -S glu glfw-x11
+sudo pacman -S glu
 ```
 
 For video support (using FFMpeg library LIBAV), also do:
