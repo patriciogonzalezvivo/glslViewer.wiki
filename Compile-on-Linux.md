@@ -80,7 +80,8 @@ make
 sudo make install
 ```
 
-**Note 1**: Newer RaspberryPi distribution do have BROADCOM drivers but work only on GBM for that use `-DFORCE_GBM=TRUE` instead
+**Note 1**: Newer RaspberryPi distribution do have BROADCOM drivers but work only on GBM for that use `-DFORCE_GBM=TRUE` instead.
+
 **Note 2**: If you are using GBM make sure on your `/boot/config.txt` you have the following lines present and/or un-commented:
 
 ```bash
