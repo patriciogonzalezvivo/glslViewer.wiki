@@ -24,14 +24,6 @@ sudo apt install git cmake xorg-dev libglu1-mesa-dev
 sudo apt install git cmake libegl1-mesa-dev libgbm-dev libgles2-mesa-dev
 ```
 
-If you are using a Raspberry PI 4 make sure on your `/boot/config.txt` you have the following lines present and/or un-commented:
-
-```bash
-dtoverlay=vc4-fkms-v3d
-max_framebuffers=2
-hdmi_force_hotplug=1
-```
-
 ### Fedora
 
 ```bash
@@ -88,4 +80,11 @@ make
 sudo make install
 ```
 
-**Note**: Newer RaspberryPi distribution do have BROADCOM drivers but work only on GBM for that use `-DFORCE_GBM=TRUE` instead
+**Note 1**: Newer RaspberryPi distribution do have BROADCOM drivers but work only on GBM for that use `-DFORCE_GBM=TRUE` instead
+**Note 2**: If you are using GBM make sure on your `/boot/config.txt` you have the following lines present and/or un-commented:
+
+```bash
+dtoverlay=vc4-fkms-v3d
+max_framebuffers=2
+hdmi_force_hotplug=1
+```
