@@ -1,9 +1,8 @@
-* [Installing](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Installing)
+* [Installing GlslViewer](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Installing)
     * [Compile on Linux](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compile-on-linux)
     * [Compile on MacOS](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compile-on-MacOS)
     * [Compile on Windows](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compile-on-Windows)
     * [Compile as WebAssembly](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compile-as-Emscripten-WebAssembly)
-
 
 * [Using GlslViewer](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Using-GlslViewer)
     * [Loading a single Fragment shader](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Using-GlslViewer#1-loading-a-single-fragment-shader)
@@ -12,10 +11,12 @@
     * [Loading Textures](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Using-GlslViewer#3-loading-textures)
     * [Audio and video Textures](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Audio-and-Video-Textures)
     * [Other arguments](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Using-GlslViewer#4-other-arguments)
-    * [Console IN commands](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Using-GlslViewer#console-in-commands)
-    * [OSC commands](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Using-GlslViewer#osc-commands)
 
-* Convention: 
+* [Interacting with GlslViewer](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Interacting-with-GlslViewer)
+    * [Console IN commands](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Interacting-with-GlslViewer#console-in-commands)
+    * [OSC commands](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Interacting-with-GlslViewer#osc-commands)
+
+* Coding for GlslViewer: 
     * [Defines](https://github.com/patriciogonzalezvivo/glslViewer/wiki/GlslViewer-DEFINES)
          * [Platform](https://github.com/patriciogonzalezvivo/glslViewer/wiki/GlslViewer-DEFINES#platform-defines)
          * [Buffers & Render Passes](https://github.com/patriciogonzalezvivo/glslViewer/wiki/GlslViewer-DEFINES#buffers-and-render-passes)
