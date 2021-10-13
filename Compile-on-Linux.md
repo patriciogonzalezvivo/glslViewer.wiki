@@ -60,7 +60,7 @@ git submodule update
 
 ## 3. Compile
 
-### For any Any Linux **X11** environment (uses of GLFW 3.0) 
+#### For any Any Linux **X11** environment (uses of GLFW 3.0) 
 
 ```bash
 mkdir build
@@ -70,7 +70,7 @@ make
 sudo make install
 ```
 
-### For **NO X11** context (uses BROADCOM legacy drivers or GBM on Raspberry PI v4)
+#### For **NO X11** context (uses BROADCOM legacy drivers or GBM on Raspberry PI v4)
 
 ```bash
 mkdir build
