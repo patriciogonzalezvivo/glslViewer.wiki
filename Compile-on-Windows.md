@@ -4,7 +4,7 @@ To compile this project you will need:
 
 * [Visual Studio 2019 or higher](https://visualstudio.microsoft.com/vs/). Make sure to check "Desktop development with C++" and "Universal Windows Platform development" are installed
 * A [git](https://gitforwindows.org/) client 
-* `cmake` (through [Scoop](https://scoop.sh/) is recommended)
+* CMake (through [Scoop](https://scoop.sh/) is recommended)
 
 ## 1. Clone repository and submodules 
 
