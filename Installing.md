@@ -1,6 +1,9 @@
-# Install in LINUX
+# Install 
 
-## Installing through PPA repository
+Currently we are working on making the installation process less painful by distributing binaries. 
+Please check if there is one in [releases](https://github.com/patriciogonzalezvivo/glslViewer/releases) that fit your needs.
+
+## Installing on Ubuntu Linux through PPA repository
 
 By adding this PPA repository you will automatically receive updates to newer versions:
 
@@ -17,17 +20,12 @@ sudo apt-get update
 sudo apt install glslviewer
 ```
 
-## Manually downloading the released .deb packages
-
-* Go to [Releases](https://github.com/patriciogonzalezvivo/glslViewer/releases)
-* Download the right `.deb` for your system architecture
-* Double click on the downloaded package and install. 
-
-# Install MacOS and Windows 
+# Compiling from source
 
 For the moment you will need to compile it from source following the instructions [here]  
 
+* [Compile on Linux](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compile-on-linux)
 * [Compile on MacOS](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compile-on-MacOS)
 * [Compile on Windows](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compile-on-Windows)
-
+* [Compile as WebAssembly](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compile-as-Emscripten-WebAssembly)
 
