@@ -7,10 +7,12 @@ git submodule init
 git submodule update
 ```
 
-## 2. Compile
+## 2. Create a Visual Studio Project
 
 ```bash
 cmake .
 ```
 
-Open in Visual Studio, compile and install by copying `glslViewer.exe` to a System Path folder
+## 3. Compile
+
+Open the project in Visual Studio, compile a `glslViewer.exe` and install it on your system by moving it into a System Path folder
