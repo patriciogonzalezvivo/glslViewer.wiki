@@ -1,3 +1,25 @@
+As we saw the shader code, images and geometry assets represent your **model**, glslViewer is just a **view** of them which can be **control** by a command interface.
+
+There are three types of command interfaces:
+
+* Execute argument `-e <command>` and `-E <command>`
+* Console IN commands
+* OSC commands
+
+![](https://github.com/patriciogonzalezvivo/glslViewer/blob/main/.github/images/control.gif)
+
+All three use lines of CSV (comma separated value) as a way to structure the commands. 
+
+When running the glslViewer is possible to make a stack of command just by adding `-e <commands>` arguments one after the other. They will be run in that order. For example if you want to wait 6 seconds and make a screenshot you could do something like:
+
+```bash
+glslViewer shader.frag -e wait,6 -e screenshot,image.png
+```
+
+The argument `-E <command>` is reserve for executing a command and then exit.
+
+You can find a list of all commands in the following entry. You can also type `//> help` in the command prompt to get a full list.
+
 
 ## Console IN commands
 
