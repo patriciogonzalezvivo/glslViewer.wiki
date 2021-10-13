@@ -60,7 +60,7 @@ git submodule update
 
 ## 3. Compile
 
-#### For any Any Linux **X11** environment (uses of GLFW 3.0) 
+#### For any Linux **X11** environment (uses of GLFW 3.0) 
 
 ```bash
 mkdir build
