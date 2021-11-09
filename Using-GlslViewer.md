@@ -72,9 +72,9 @@ Beside for texture uniforms other arguments can be add to `glslViewer`:
 
 * `--fxaa` adds a FXAA as postprocessing filter
 
-* `-e <command>` execute [command](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Using-GlslViewer#console-in-commands) when start. Multiple `-e` flags can be chained
+* `-e <command>` execute [command](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Interacting-with-GlslViewer) when start. Multiple `-e` flags can be chained
 
-* `-E <command>` execute [command](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Using-GlslViewer#console-in-commands) then exit
+* `-E <command>` execute [command](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Interacting-with-GlslViewer) then exit
 
 * `-p <OSC_LISTENTING_PORT>` listen for OSC commands
 
