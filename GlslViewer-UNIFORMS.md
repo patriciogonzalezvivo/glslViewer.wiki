@@ -1,20 +1,18 @@
 ## Native UNIFORMS
 
-* `uniform int u_frame;`: frame number
+* `uniform int   u_frame;`: frame number
 
 * `uniform float u_time;`: shader playback time (in seconds)
 
 * `uniform float u_delta;`: delta time between frames (in seconds)
 
-* `uniform vec4 u_date;`: year, month, day and seconds
+* `uniform vec4  u_date;`: year, month, day and seconds
 
-* `uniform vec2 u_resolution;`: viewport resolution (in pixels)
+* `uniform vec2  u_resolution;`: viewport resolution (in pixels)
 
-* `uniform vec2 u_mouse;`: mouse pixel coords
+* `uniform vec2  u_mouse;`: mouse pixel coords
 
-* `varying vec2 v_texcoord`: UV of the billboard ( normalized )
-
-* `uniform vec3 u_camera`: Position of the camera
+* `uniform vec3  u_camera`: Position of the camera
 
 * `uniform float u_cameraFarClip`: far clipping
 
@@ -22,21 +20,23 @@
 
 * `uniform float u_cameraDistance`: camera distance to target (0,0,0)
 
-* `uniform mat3 u_normalMatrix`: Normal Matrix
+* `uniform bool  u_cameraChange`: true when the camera change position
 
-* `uniform mat4 u_modelMatrix`: Model Matrix
+* `uniform mat3  u_normalMatrix`: Normal Matrix
 
-* `uniform mat4 u_viewMatrix`: View Matrix
+* `uniform mat4  u_modelMatrix`: Model Matrix
 
-* `uniform mat4 u_projectionMatrix`: Projection Matrix
+* `uniform mat4  u_viewMatrix`: View Matrix
 
-* `uniform mat4 u_modelViewProjectionMatrix`: Model + View + Projection Matrix
+* `uniform mat4  u_projectionMatrix`: Projection Matrix
 
-* `uniform vec3 u_light`: Position of the light
+* `uniform mat4  u_modelViewProjectionMatrix`: Model + View + Projection Matrix
 
-* `uniform vec3 u_lightColor`: Color of the light
+* `uniform vec3  u_light`: Position of the light
 
-* `uniform mat4 u_lightMatrix`: Light Matrix for reprojecting shadows
+* `uniform vec3  u_lightColor`: Color of the light
+
+* `uniform mat4  u_lightMatrix`: Light Matrix for reprojecting shadows
 
 * `uniform sampler2D u_tex[number]`: default textures names
 
@@ -54,4 +54,4 @@ Only on 3D scenes (when you load a geometry)
 
 * `uniform samplerCube u_cubeMap`:  loaded cubemap
 
-* `uniform vec3 u_SH[9]`: Pre computed Spherical Harmonics of the loaded cubemap
+* `uniform vec3  u_SH[9]`: Pre computed Spherical Harmonics of the loaded cubemap
