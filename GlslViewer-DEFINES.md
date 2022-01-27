@@ -18,12 +18,20 @@ The following defines fork and reuse the same shader program in different passes
 
 * `FLOOR`: add a floor geometry and fork the behavior of the shader to render the floor using it
 
-* `BUFFER_[NUMBER]`: added extra buffer passes through branching subshader. Each time you add a `uniform sampler2D u_buffer[NUMBER];`, glslViewer will run another version of the same shader code but with the `#define BUFFER_[NUMBER]` on top and save the content into `u_buffer[NUMBER]` texture buffer. This way you can code different buffers with a single source file. Please take a look to [this examples](https://github.com/patriciogonzalezvivo/glslViewer/tree/master/examples/2D/03_buffers) to see how this works.
+* `BUFFER_[NUMBER]`: added extra buffer passes through branching subshader. Each time you add a `uniform sampler2D u_buffer[NUMBER];`, glslViewer will run another version of the same shader code but with the `#define BUFFER_[NUMBER]` on top and save the content into `u_buffer[NUMBER]` texture buffer. This way you can code different passes with a single source file. Please take a look to [this examples](https://github.com/patriciogonzalezvivo/glslViewer/tree/master/examples/2D/01_buffers) to see how this works.
+
+* `DOUBLE_BUFFER_[NUMBER]`: added extra double buffer (for PingPong passes) through branching subshader. Each time you add a `uniform sampler2D u_doubleBuffer[NUMBER];`, glslViewer will run another version of the same shader code but with the `#define DOUBLE_BUFFER_[NUMBER]` on top and save the content into `u_buffer[NUMBER]` texture buffer. This way you can code different Ping-Pong passes with a single source file. Please take a look to [this examples](https://github.com/patriciogonzalezvivo/glslViewer/tree/master/examples/2D/02_double_buffers) to see how this works.
 
 ![](https://github.com/patriciogonzalezvivo/glslViewer/blob/main/.github/images/buffers.gif)
 
-* `POSTPROCESSING`: added a post-processing pass where the main scene have been render to `uniform sampler2D u_scene;` and `uniform sampler2D u_sceneDepth;`.
+* 'CONVOLUTION_PYRAMID_[NUMBER]': perform [Convolution Pyramids](http://leibniz.cs.huji.ac.il/tr/1289.pdf) to the content of a buffer where the result will be stored as `uniform sampler2D u_convolutionPyramid[NUMBER]`. Please take a look to [this examples](https://github.com/patriciogonzalezvivo/glslViewer/tree/master/examples/2D/03_convolution_pyramids) to see how this works. For advance use is possible to overwrite the up/down scaling shaders using `#ifdef CONVOLUTION_PYRAMID_ALGORITHM` and the uniforms:
 
+```glsl
+uniform sampler2D   u_convolutionPyramidTex0`
+uniform sampler2D   u_convolutionPyramidTex1;
+uniform bool        u_convolutionPyramidUpscaling;
+```
+* `POSTPROCESSING`: added a post-processing pass where the main scene have been render to `uniform sampler2D u_scene;` and `uniform sampler2D u_sceneDepth;`.
 
 ## Geometry defines
 
