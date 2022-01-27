@@ -42,11 +42,11 @@
 
 * `uniform sampler2D u_buffer[number]`: extra buffers forked with the define flag `BUFFER_[number]` on a subshaders. [learn more about this here](https://github.com/patriciogonzalezvivo/glslViewer/wiki/GlslViewer-DEFINES#buffers-and-render-passes)
 
+![](https://github.com/patriciogonzalezvivo/glslViewer/blob/main/.github/images/buffers.gif)
+
 * `uniform sampler2D u_doubleBuffer[number]`: extra double buffers forked with the define flag `DOUBLE_BUFFER_[number]` on a subshaders. [learn more about this here](https://github.com/patriciogonzalezvivo/glslViewer/wiki/GlslViewer-DEFINES#buffers-and-render-passes)
 
 * `uniform sampler2D u_convolutionPyramid[number]`: perform convolution pyramids on a buffer with the define flag `CONVOLUTION_PYRAMID_[number]` on a subshaders. [learn more about this here](https://github.com/patriciogonzalezvivo/glslViewer/wiki/GlslViewer-DEFINES#buffers-and-render-passes)
-
-![](https://github.com/patriciogonzalezvivo/glslViewer/blob/main/.github/images/buffers.gif)
 
 Only on 3D scenes (when you load a geometry)
 
