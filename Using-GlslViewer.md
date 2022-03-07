@@ -66,7 +66,9 @@ Beside for texture uniforms other arguments can be add to `glslViewer`:
 
 * `--screensaver` or  `-ss` run in screensaver mode (fullscreen mode and any mouse or key event will exit)
 
-* `--holoplay <0/1/2>` open glslViewer on a Looking Glass holo display in different levels of definition
+* `--quilt <0-7>` compose a quilt of different render positions renders for volumetric devices like LGF. 
+
+* `--lenticular [path/to/visual.json]` open glslViewer on a Looking Glass holo display WIP
 
 * `--nocursor` hides the cursor
 
