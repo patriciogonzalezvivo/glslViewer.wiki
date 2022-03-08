@@ -107,6 +107,8 @@ u_myVec3,0.0,0.5,0.0
 
 * `textures[,on|off]`               return a list of textures as their uniform name and path. If it's `on` will show them on screen
 
+* `streams,speed,<speed_factor>`    set speed factor for all video streams. Default: 1.0
+
 * `camera_distance[,<dist>]`        get or set the camera distance to the target.
 
 * `camera_position[,<x>,<y>,<z>]`   get or set the camera position.
