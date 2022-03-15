@@ -1,5 +1,6 @@
-Currently we are working on making the installation process less painful by distributing binaries. 
-Please check if there is one in [releases](https://github.com/patriciogonzalezvivo/glslViewer/releases) that fit your needs.
+
+
+Download Windows installations files and Debian Linux packages from [releases](https://github.com/patriciogonzalezvivo/glslViewer/releases) 
 
 ### Installing on Ubuntu Linux through PPA repository
 
