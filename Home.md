@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 What is GlslViewer?
 
 It's an efficient, robust and flexible GLSL sandbox for working on 2D and 3D shaders. 
