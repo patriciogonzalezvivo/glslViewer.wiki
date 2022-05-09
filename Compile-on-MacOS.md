@@ -1,7 +1,7 @@
 ## 1. Install dependencies
 
 ```bash
-brew install pkg-config
+brew install pkg-config cmake ncurses
 ```
 
 For video support (using FFMpeg library LIBAV), also do:
