@@ -3,7 +3,7 @@
 #### Ubuntu 
 
 ```bash
-sudo apt install git cmake xorg-dev libglu1-mesa-dev
+sudo apt install git cmake xorg-dev libglu1-mesa-dev libncurses5-dev libncursesw5-dev 
 ```
 
 For video support (using FFMpeg library LIBAV), also do:
@@ -15,20 +15,20 @@ sudo apt install ffmpeg libavcodec-dev libavcodec-extra libavfilter-dev libavfil
 #### RaspberryPi OS (with X11)
 
 ```bash
-sudo apt install git cmake xorg-dev libglu1-mesa-dev
+sudo apt install git cmake xorg-dev libglu1-mesa-dev libncurses5-dev libncursesw5-dev 
 ```
 
 #### RaspberryPi OS (without X11)
 
 ```bash
-sudo apt install git cmake libgbm-dev libdrm-dev libegl1-mesa-dev libgles2-mesa-dev
+sudo apt install git cmake libgbm-dev libdrm-dev libegl1-mesa-dev libgles2-mesa-dev libncurses5-dev libncursesw5-dev 
 ```
 
 #### Fedora
 
 ```bash
 sudo dnf install git gcc-c++ cmake mesa-libGLU-devel libXi-devel libXxf86vm-devel
-sudo yum install libXdamage-devel 
+sudo yum install libXdamage-devel ncurses-devel
 
 ```
 
@@ -40,7 +40,7 @@ sudo dnf install ffmpeg ffmpeg-devel
 #### Arch 
 
 ```bash
-sudo pacman -S glu
+sudo pacman -S glu ncurses
 ```
 
 For video support (using FFMpeg library LIBAV), also do:
