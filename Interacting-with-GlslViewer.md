@@ -93,7 +93,7 @@ u_myVec3,0.0,0.5,0.0
 
 * `bboxes[,on|off]`                 show/hide bounding box
 
-* `histogram[,on|off]`              show/hide histogram
+* `plot[,off|histogram|fps|ms]`     show/hide plot of histogram, fps or ms per frame.
 
 * `error_screen[,on|off]`           show/hide magenta error screen on error. When off will keep playing the previous code.
 
@@ -163,9 +163,11 @@ u_myVec3,0.0,0.5,0.0
 
 * `max_mem_in_queue[,<bytes>]`      get or set the maximum amount of ram in bytes which is used to queue up images generate by the `sequence` command for saving to disk. Note: a low amount of memory can and will result in a bad multicore utilisation. Therefore: tune this number carefully!
 
-* `secs,<A_sec>,<B_sec>`            save a sequence of images from A to B second.
+* `secs,<A_sec>,<B_sec>[,<fps>]`                      save a sequence of images from A to B second at fps (default 24)
 
-* `frames,<A_sec>,<B_sec>`          save a sequence of images from frame A to frame B.
+* `frames,<frame_A>,<frame_B>[,<fps>]`                save a sequence of images from frame A to frame B at fps (default 24)
+
+* `record,<filename>.mp4|gif,<A_sec>,<B_sec>[,<fps>]` record a MP4 or GIF from second A to second B at fps (default 24)
 
 * `wait,<seconds>`                  wait `<seconds>` until executing the next command
 
