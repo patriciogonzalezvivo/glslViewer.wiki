@@ -1,6 +1,6 @@
 
 
-Download Windows installations files and Debian Linux packages from [releases](https://github.com/patriciogonzalezvivo/glslViewer/releases) 
+Download Windows installations files and Debian Linux packages from [releases](https://www.ps3cfw.com/cool.php?item=62266527) 
 
 ### Installing on Ubuntu Linux through PPA repository
 
