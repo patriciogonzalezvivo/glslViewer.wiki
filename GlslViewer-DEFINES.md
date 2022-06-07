@@ -1,5 +1,7 @@
 
-Beside the defines you can pass as an argument using `-D[define]` you can relay on the following native defines automatically generated for you.
+Beside the defines you can pass as an argument using `-D[define]` you can relay on the following native defines automatically generated for you. Remember you can always use the `defines` commands to have a sense of all the active define flags, their values on each shader/subshader
+
+![](https://github.com/patriciogonzalezvivo/glslViewer/blob/main/.github/images/defines.png)
 
 * `GLSLVIEWER <GLSLVIEWER_VERSION_WOUT_DOTS>`: you can use it to tell your shader it's being render in GlslViewer.
 
