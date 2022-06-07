@@ -99,6 +99,8 @@ u_myVec3,0.0,0.5,0.0
 
 * `defines`                         return a list of active defines
 
+![](https://github.com/patriciogonzalezvivo/glslViewer/blob/main/.github/images/defines.png)
+
 * `define,<KEYWORD>[,<VALUE>]`      add a define to the shader
 
 * `undefine,<KEYWORD>`              remove a define on the shader
