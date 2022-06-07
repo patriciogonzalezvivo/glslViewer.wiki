@@ -13,7 +13,7 @@
     * [Other arguments](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Using-GlslViewer#4-other-arguments)
 
 * [Interacting with GlslViewer](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Interacting-with-GlslViewer)
-    * [Console IN](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Interacting-with-GlslViewer#console-in-commands)
+    * [Console Commands](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Interacting-with-GlslViewer#console-in-commands)
     * [OSC](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Interacting-with-GlslViewer#osc-commands)
 
 * Coding for GlslViewer: 
