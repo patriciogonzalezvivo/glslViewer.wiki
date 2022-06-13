@@ -72,6 +72,8 @@ Beside for texture uniforms other arguments can be add to `glslViewer`:
 
 * `--nocursor` hides the cursor
 
+* `--noncurses` disable the NCurses console interface
+
 * `--fxaa` adds a FXAA as postprocessing filter
 
 * `-e <command>` execute [command](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Interacting-with-GlslViewer) when start. Multiple `-e` flags can be chained
