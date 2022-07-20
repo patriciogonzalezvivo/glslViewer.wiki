@@ -12,13 +12,13 @@ For video support (using FFMpeg library LIBAV), also do:
 sudo apt install ffmpeg libavcodec-dev libavcodec-extra libavfilter-dev libavfilter-extra libavdevice-dev libavformat-dev libavutil-dev libswscale-dev libv4l-dev libjpeg-dev libpng-dev libtiff-dev
 ```
 
-#### RaspberryPi OS (with X11)
+#### RaspberryPi OS (with X11/Wayland Window Manager)
 
 ```bash
 sudo apt install git cmake xorg-dev libglu1-mesa-dev libncurses5-dev libncursesw5-dev 
 ```
 
-#### RaspberryPi OS (without X11)
+#### RaspberryPi OS (without X11/Wayland Window Manager)
 
 ```bash
 sudo apt install git cmake libgbm-dev libdrm-dev libegl1-mesa-dev libgles2-mesa-dev libncurses5-dev libncursesw5-dev 
