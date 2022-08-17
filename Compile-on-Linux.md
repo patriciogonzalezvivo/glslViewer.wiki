@@ -27,14 +27,14 @@ sudo apt install git cmake libgbm-dev libdrm-dev libegl1-mesa-dev libgles2-mesa-
 #### Fedora
 
 ```bash
-sudo dnf install git gcc-c++ cmake mesa-libGLU-devel libXi-devel libXxf86vm-devel
+sudo dnf install git gcc-c++ cmake mesa-libGLU-devel libXi-devel libXxf86vm-devel libXrandr-devel libXinerama-devel libXcursor-devel libatomic
 sudo yum install libXdamage-devel ncurses-devel
 
 ```
 
 For video support (using FFMpeg library LIBAV), also do:
 ```bash
-sudo dnf install ffmpeg ffmpeg-devel
+sudo dnf install ffmpeg-free ffmpeg-free-devel
 ```
 
 #### Arch 
