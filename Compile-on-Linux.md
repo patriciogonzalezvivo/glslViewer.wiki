@@ -34,7 +34,7 @@ sudo yum install libXdamage-devel ncurses-devel
 
 For video support (using FFMpeg library LIBAV), also do:
 ```bash
-sudo dnf install ffmpeg-free ffmpeg-free-devel
+sudo dnf install ffmpeg ffmpeg-devel
 ```
 
 #### Arch 
