@@ -27,8 +27,9 @@ sudo apt install git cmake libgbm-dev libdrm-dev libegl1-mesa-dev libgles2-mesa-
 #### Fedora
 
 ```bash
-sudo dnf install git gcc-c++ cmake mesa-libGLU-devel libXi-devel libXxf86vm-devel libXrandr-devel libXinerama-devel libXcursor-devel libatomic
+sudo dnf install git gcc-c++ cmake mesa-libGLU-devel libXi-devel libXxf86vm-devel libXrandr-devel libXinerama-devel libXcursor-devel ncurses-compat-libs ncurses-static libatomic
 sudo yum install libXdamage-devel ncurses-devel
+sudo ldconfig -v
 
 ```
 
