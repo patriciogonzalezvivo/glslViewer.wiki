@@ -78,33 +78,33 @@ uniform bool        u_convolutionPyramidUpscaling;
 
 * `MATERIAL_AMBIENT`: the  color as `vec3`
 
-* `MATERIAL_AMBIENTMAP`: the name of a `samplerd2D`
+* `MATERIAL_AMBIENTMAP`: the name of a `sampler2D`
 
 * `MATERIAL_BASECOLOR`: a color as `vec3`
 
-* `MATERIAL_BASECOLORMAP`: the name of a `samplerd2D`
+* `MATERIAL_BASECOLORMAP`: the name of a `sampler2D`
 
 * `MATERIAL_SPECULAR`: a color as `vec3`
 
-* `MATERIAL_SPECULARMAP`: the name of a `samplerd2D`
+* `MATERIAL_SPECULARMAP`: the name of a `sampler2D`
 
 * `MATERIAL_ROUGHNESS`: a normalize float value
 
-* `MATERIAL_ROUGHNESSMAP`: the name of a `samplerd2D`
+* `MATERIAL_ROUGHNESSMAP`: the name of a `sampler2D`
 
 * `MATERIAL_METALLIC`: a normalize float value
 
-* `MATERIAL_METALLICMAP`: the name of a `samplerd2D`
+* `MATERIAL_METALLICMAP`: the name of a `sampler2D`
 
 * `MATERIAL_SHININESS`: a scallar factor for speculars
 
 * `MATERIAL_SHEEN`: a normalize float value
 
-* `MATERIAL_SHEENMAP`: the name of a `samplerd2D`
+* `MATERIAL_SHEENMAP`: the name of a `sampler2D`
 
-* `MATERIAL_SPECULAR_HIGHLIGHTMAP`: the name of a `samplerd2D`
+* `MATERIAL_SPECULAR_HIGHLIGHTMAP`: the name of a `sampler2D`
 
-* `MATERIAL_REFLECTIONMAP`: the name of a `samplerd2D`
+* `MATERIAL_REFLECTIONMAP`: the name of a `sampler2D`
 
 * `MATERIAL_CLEARCOAT_THICKNESS`: a normalize float value
 
@@ -116,15 +116,15 @@ uniform bool        u_convolutionPyramidUpscaling;
 
 * `MATERIAL_EMISSIVE`: a color as `vec3`
 
-* `MATERIAL_EMISSIVEMAP`: the name of a `samplerd2D`
+* `MATERIAL_EMISSIVEMAP`: the name of a `sampler2D`
 
-* `MATERIAL_NORMALMAP`: the name of a `samplerd2D`
+* `MATERIAL_NORMALMAP`: the name of a `sampler2D`
 
-* `MATERIAL_BUMPMAP`: the name of a `samplerd2D`
+* `MATERIAL_BUMPMAP`: the name of a `sampler2D`
 
-* `MATERIAL_DISPLACEMENTMAP`: the name of a `samplerd2D`
+* `MATERIAL_DISPLACEMENTMAP`: the name of a `sampler2D`
 
-* `MATERIAL_ALPHAMAP`: the name of a `samplerd2D`
+* `MATERIAL_ALPHAMAP`: the name of a `sampler2D`
 
 * `MATERIAL_TRANSMITTANCE`: a color as `vec3`
 
