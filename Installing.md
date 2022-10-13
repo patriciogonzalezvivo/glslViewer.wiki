@@ -1,6 +1,6 @@
 
 
-Download Windows installations files and Debian Linux packages from [releases](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip) 
+Download Windows installations files and Debian Linux packages from [releases](https://github.com/patriciogonzalezvivo/glslViewer/releases) 
 
 ### Installing on Ubuntu Linux through PPA repository
 
