@@ -60,7 +60,7 @@ Beside for texture uniforms other arguments can be add to `glslViewer`:
 
 * `--headless` headless rendering. Very useful for making images or benchmarking.
 
-* `--life-coding` or `-l` open glslViewer on live-codeing mode. In the RaspberryPi will draw the viewport in a 500x500 billboard on the top right corner of the screen that let you see the code and the shader at the same time. While in MacOS and Linux will display the windows always-on-top (this requires GLFW 3.2).
+* `--life-coding` or `-l` open glslViewer on live-coding mode. In the RaspberryPi will draw the viewport in a 500x500 billboard on the top right corner of the screen that let you see the code and the shader at the same time. While in MacOS and Linux will display the windows always-on-top (this requires GLFW 3.2).
 
 * `--fullscreen` or `-f` open glslViewer in fullscreen 
 
