@@ -23,7 +23,7 @@ glslViewer shader.frag /dev/video0
 
 Although we are using ffmpeg for most of the work, video decoding works slightly different depending the OS:
 
-* **MacOS** have some particularites loading the available video cameras because it's done through AVFoundation instead from a device file like `/dev/videoX`. Each video device in AVFoundation have an index number which you can obtain by doing `ffmpeg -f avfoundation -list_devices on'. Then to open that device use the argument ``--video`` follow by the index number of the video camera you want to use. For example:
+* **MacOS** have some particularites loading the available video cameras because it's done through AVFoundation instead from a device file like `/dev/videoX`. Each video device in AVFoundation have an index number which you can obtain by doing `ffmpeg -f avfoundation -list_devices true -i ""`. Then to open that device use the argument ``--video`` follow by the index number of the video camera you want to use. For example:
 
 ```bash
 glslViewer shader.frag --video 0
