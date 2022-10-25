@@ -3,7 +3,7 @@
 #### Ubuntu 
 
 ```bash
-sudo apt install git cmake xorg-dev libglu1-mesa-dev libncurses5-dev libncursesw5-dev 
+sudo apt install git build-essential cmake xorg-dev libglu1-mesa-dev libncurses5-dev libncursesw5-dev 
 ```
 
 For video support (using FFMpeg library LIBAV), also do:
