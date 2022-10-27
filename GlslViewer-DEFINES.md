@@ -26,7 +26,7 @@ The following defines fork and reuse the same shader program in different passes
 
 ![](https://github.com/patriciogonzalezvivo/glslViewer/blob/main/.github/images/buffers.gif)
 
-* 'CONVOLUTION_PYRAMID_[NUMBER]': perform [Convolution Pyramids](http://leibniz.cs.huji.ac.il/tr/1289.pdf) to the content of a buffer where the result will be stored as `uniform sampler2D u_convolutionPyramid[NUMBER]`. Please take a look to [this examples](https://github.com/patriciogonzalezvivo/glslViewer/tree/master/examples/2D/03_convolution_pyramids) to see how this works. For advance use is possible to overwrite the up/down scaling shaders using `#ifdef CONVOLUTION_PYRAMID_ALGORITHM` and the uniforms:
+* `CONVOLUTION_PYRAMID_[NUMBER]`: perform [Convolution Pyramids](http://leibniz.cs.huji.ac.il/tr/1289.pdf) to the content of a buffer where the result will be stored as `uniform sampler2D u_pyramid[NUMBER]`. Please take a look to [this examples](https://github.com/patriciogonzalezvivo/glslViewer/tree/master/examples/2D/03_convolution_pyramids) to see how this works. For advance use is possible to overwrite the up/down scaling shaders using `#ifdef CONVOLUTION_PYRAMID_ALGORITHM` and the uniforms:
 
 ```glsl
 uniform sampler2D   u_convolutionPyramidTex0;
