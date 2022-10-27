@@ -21,6 +21,7 @@ The following defines fork and reuse the same shader program in different passes
 * `FLOOR`: add a floor geometry and fork the behavior of the shader to render the floor using it
 
 * `BUFFER_[NUMBER]`: added extra buffer passes through branching subshader. Each time you add a `uniform sampler2D u_buffer[NUMBER];`, glslViewer will run another version of the same shader code but with the `#define BUFFER_[NUMBER]` on top and save the content into `u_buffer[NUMBER]` texture buffer. This way you can code different passes with a single source file. Please take a look to [this examples](https://github.com/patriciogonzalezvivo/glslViewer/tree/master/examples/2D/01_buffers) to see how this works.
+![Bg_Mt](https://user-images.githubusercontent.com/346914/198333499-abdbd9ac-dd78-4602-be8b-8636c32651c9.svg)
 
 * `DOUBLE_BUFFER_[NUMBER]`: added extra double buffer (for PingPong passes) through branching subshader. Each time you add a `uniform sampler2D u_doubleBuffer[NUMBER];`, glslViewer will run another version of the same shader code but with the `#define DOUBLE_BUFFER_[NUMBER]` on top and save the content into `u_buffer[NUMBER]` texture buffer. This way you can code different Ping-Pong passes with a single source file. Please take a look to [this examples](https://github.com/patriciogonzalezvivo/glslViewer/tree/master/examples/2D/02_double_buffers) to see how this works.
 
