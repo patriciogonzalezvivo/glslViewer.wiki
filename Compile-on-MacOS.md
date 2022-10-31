@@ -28,3 +28,5 @@ cmake ..
 make
 sudo make install
 ```
+
+If you get a Segmentation fault error [try this](https://github.com/patriciogonzalezvivo/glslViewer/issues/294#issuecomment-1294395521)
