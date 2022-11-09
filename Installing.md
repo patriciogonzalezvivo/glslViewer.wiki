@@ -19,6 +19,14 @@ sudo apt-get update
 sudo apt install glslviewer
 ```
 
+### Installing on macOS with Homebrew
+
+With [Homebrew](https://brew.sh/) installed simply run:
+
+```bash
+brew install glslviewer
+```
+
 # Compiling from source
 
 For the moment you will need to compile it from source following the instructions [here]  
