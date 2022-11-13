@@ -29,7 +29,7 @@ Once you open the `.sln` solution file on Visual Studio, you can compile it by u
 
 ## 5. Install
 
-In order to lunch glslViewer anywhere on your system (doesn't matter in which directory you are in the terminal/console) you will need to find the `glslViewer.exe` into a System Path folder.
+In order to launch glslViewer anywhere on your system (doesn't matter in which directory you are in the terminal/console) you will need to find the `glslViewer.exe` into a System Path folder.
 
 For that you have two options:
 * adding the folder where `glslViewer.exe` is into your System Path [for which you can follow this directions](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/)
