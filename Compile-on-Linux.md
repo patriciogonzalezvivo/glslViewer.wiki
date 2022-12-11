@@ -12,6 +12,12 @@ For video support (using FFMpeg library LIBAV), also do:
 sudo apt install ffmpeg libavcodec-dev libavcodec-extra libavfilter-dev libavfilter-extra libavdevice-dev libavformat-dev libavutil-dev libswscale-dev libv4l-dev libjpeg-dev libpng-dev libtiff-dev
 ```
 
+For supporting thumbnails creation of 3D models through GlslViewer: 
+
+```bash
+sudo apt install xvfb
+```
+
 #### RaspberryPi OS (with X11/Wayland Window Manager)
 
 ```bash
@@ -30,12 +36,16 @@ sudo apt install git cmake libgbm-dev libdrm-dev libegl1-mesa-dev libgles2-mesa-
 sudo dnf install git gcc-c++ cmake mesa-libGLU-devel libXi-devel libXxf86vm-devel libXrandr-devel libXinerama-devel libXcursor-devel ncurses-compat-libs ncurses-static libatomic
 sudo yum install libXdamage-devel ncurses-devel
 sudo ldconfig -v
-
 ```
 
 For video support (using FFMpeg library LIBAV), also do:
 ```bash
 sudo dnf install ffmpeg ffmpeg-devel
+```
+
+For supporting thumbnails creation of 3D models through GlslViewer: 
+```bash
+sudo yum install xorg-x11-server-Xvfb
 ```
 
 #### Arch 
@@ -48,6 +58,11 @@ For video support (using FFMpeg library LIBAV), also do:
 
 ```bash
 sudo pacman -S ffmpeg
+```
+
+For supporting thumbnails creation of 3D models through GlslViewer: 
+```bash
+sudo pacman -S xorg-server-xvfb
 ```
 
 ## 2. Clone repository and submodules 
