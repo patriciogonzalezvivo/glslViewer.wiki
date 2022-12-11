@@ -105,3 +105,40 @@ dtoverlay=vc4-fkms-v3d
 max_framebuffers=2
 hdmi_force_hotplug=1
 ```
+
+## Install GlslViewer as a screenSaver 
+
+Add `GlslScreenSaver` to run at the beginning of your session. Here you have two options:
+
+Run `gnome-session-properties`, Click on `Add` and then fill the following data
+
+```
+Name:    GlslScreenSaver
+Command: glslScreenSaver daemon
+```
+
+Should look like this
+![01](https://user-images.githubusercontent.com/346914/206922093-2a9ea123-2645-45fb-aedb-dc7f3cc7cf67.png)
+
+Or run `gnome-tweaks`, Click on `Startup Applications` then the `+` button and search for `glslScreenSaver`. 
+
+![02](https://user-images.githubusercontent.com/346914/206922106-0594a59b-dcc2-4b77-9714-59790917ad5a.png)
+
+If you want to customize your own screensaver shaders copy `/usr/share/glslViewer/glslScreenSaver.yaml` to your home folder `~/.glslScreenSaver.yaml`. Then edit it to choose how much time and what shader (o list of shaders) should run:
+
+```bash
+cp /usr/share/glslViewer/glslScreenSaver.yaml ~/.glslScreenSaver.yaml
+nano ~/.glslScreenSaver.yaml
+```
+
+## Make your own screensaver
+
+1. Duplicate any of the default shaders under `~/.glslScreenSaver/`
+2. Edit it with your favorite code editor and then add it to `~/.glslScreenSaver.yaml`
+3. Try it out by running:
+
+```bash
+glslScreenSaver
+```
+
+Note: If you are new to glsl shader you probably want to take a look to https://thebookofshaders.com/ to learn how to code them
