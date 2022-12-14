@@ -86,6 +86,8 @@ make
 sudo make install
 ```
 
+**Note**: If you are installing in WSL2, other users have pointed to [this article as a useful resource](https://aalonso.dev/blog/how-to-use-gui-apps-in-wsl2-forwarding-x-server-cdj) 
+
 #### For **NO X11** context (uses BROADCOM legacy drivers or GBM on Raspberry PI v4)
 
 ```bash
