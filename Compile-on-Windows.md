@@ -34,3 +34,5 @@ In order to launch glslViewer anywhere on your system (doesn't matter in which d
 For that you have two options:
 * adding the folder where `glslViewer.exe` is into your System Path [for which you can follow this directions](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/)
 * moving `glslViewer.exe` to an existing System Path folder
+
+**Note**: If you are installing in WSL2, other users have pointed to [this article as a useful resource](https://aalonso.dev/blog/how-to-use-gui-apps-in-wsl2-forwarding-x-server-cdj) 
