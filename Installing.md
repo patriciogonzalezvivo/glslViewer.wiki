@@ -27,6 +27,14 @@ With [Homebrew](https://brew.sh/) installed simply run:
 brew install glslviewer
 ```
 
+### Installing on Windows with Scoop
+
+With [Scoop](https://scoop.sh/) installed simply run:
+
+```bash
+scoop install glslviewer
+```
+
 # Compiling from source
 
 For the moment you will need to compile it from source following the instructions [here]  
