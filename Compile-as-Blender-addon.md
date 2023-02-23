@@ -3,9 +3,9 @@
 
 You can find how to install your platform **dependencies** in one of these three pages:
 
-    * [Linux](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compile-on-linux)
-    * [MacOS](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compile-on-MacOS)
-    * [Windows](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compile-on-Windows)
+* [Linux](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compile-on-linux)
+* [MacOS](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compile-on-MacOS)
+* [Windows](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compile-on-Windows)
 
 Remember you only need to install the dependencies (step 1)
 
@@ -17,6 +17,7 @@ Blender have an internal `script/addons` folder. Cloning this repository there i
 cd ~/.config/blender/3.4/scripts/addons
 git clone --recursive https://github.com/patriciogonzalezvivo/glslViewer.git
 cd glslViewer
+git checkout blender
 git submodule init
 git submodule update
 mkdir build
