@@ -12,12 +12,12 @@ Remember you only need to install the dependencies (step 1)
 ## 2. Clone this repository on your addons folder 
 
 Blender have an internal `script/addons` folder. Cloning this repository there is the best way to have a good dev experience. For me that folder is in `~/.config/blender/3.4/scripts/addons` but depending on your platform this path should be different.
+**Important Note:** you will need to have the Python version development libraries that match your Blender version. For example, for Blender 3.4.1 you need Python 3.10
 
 ```
 cd ~/.config/blender/3.4/scripts/addons
 git clone --recursive https://github.com/patriciogonzalezvivo/glslViewer.git
 cd glslViewer
-git checkout blender
 git submodule init
 git submodule update
 mkdir build
