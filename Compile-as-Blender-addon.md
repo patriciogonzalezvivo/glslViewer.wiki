@@ -29,5 +29,5 @@ make
 ## 3. Enable the glslViewer addon
 
 Go to "Preferences" > "Add-ons" and search for "glslViewer" then click the checkbox to enable.
-If you are have LYGIA installed locally add the folder where LYGIA is as a "Include Folder", it will use this path to search for `#include "something.glsl" dependencies`
+
 
