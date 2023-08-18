@@ -9,9 +9,11 @@ Beside the defines you can pass as an argument using `-D[define]` you can relay 
  
 * `PLATFORM_OSX`: added only on MacOS/OSX platforms.
 
-* `PLATFORM_RPI`: added only only on RaspberryPi devices.
+* `PLATFORM_RPI`: added only on RaspberryPi devices.
 
 * `PLATFORM_LINUX`: added only in i86 and 64bit Linux platforms.
+
+* `PLATFORM_WEBGL`: added only on WASM or WebGL platforms.
 
 ## Buffers and DoubleBuffers
 The following defines fork and reuse the same shader program in different buffers
