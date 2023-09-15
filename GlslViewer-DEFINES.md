@@ -23,15 +23,15 @@ The following defines fork and reuse the same shader program in different buffer
 * `BUFFER_[NUMBER]`: added extra buffer passes through branching subshader. Each time you add a `uniform sampler2D u_buffer[NUMBER];`, glslViewer will run another version of the same shader code but with the `#define BUFFER_[NUMBER]` on top and save the content into `u_buffer[NUMBER]` texture buffer. This way you can code different passes with a single source file. Please take a look to [this examples](https://github.com/patriciogonzalezvivo/glslViewer/tree/master/examples/2D/01_buffers) to see how this works.
 ![B_Mt](https://user-images.githubusercontent.com/346914/198334848-42a4f4ba-cf5e-4fb5-a017-da18c0b8dc6b.svg)
 
-* `DOUBLE_BUFFER_[NUMBER]`: added extra double buffer (for PingPong passes) through branching subshader. Each time you add a `uniform sampler2D u_doubleBuffer[NUMBER];`, glslViewer will run another version of the same shader code but with the `#define DOUBLE_BUFFER_[NUMBER]` on top and save the content into `u_buffer[NUMBER]` texture buffer. This way you can code different Ping-Pong passes with a single source file. Please take a look to [this examples](https://github.com/patriciogonzalezvivo/glslViewer/tree/master/examples/2D/02_double_buffers) to see how this works.
+* `DOUBLE_BUFFER_[NUMBER]`: added extra double buffer (for PingPong passes) through branching subshader. Each time you add a `uniform sampler2D u_doubleBuffer[NUMBER];`, glslViewer will run another version of the same shader code but with the `#define DOUBLE_BUFFER_[NUMBER]` on top and save the content into `u_buffer[NUMBER]` texture buffer. This way you can code different Ping-Pong passes with a single source file. Please take a look to [this examples](https://github.com/patriciogonzalezvivo/glslViewer/blob/main/examples/test_poisson_fill.frag) to see how this works.
 ![D_Mt](https://user-images.githubusercontent.com/346914/198334801-76edcf24-519b-4b50-8bdf-4e3f01d42ccd.svg)
 
-* `CONVOLUTION_PYRAMID_[NUMBER]`: perform [Convolution Pyramids](http://leibniz.cs.huji.ac.il/tr/1289.pdf) to the content of a buffer where the result will be stored as `uniform sampler2D u_pyramid[NUMBER]`. Please take a look to [this examples](https://github.com/patriciogonzalezvivo/glslViewer/tree/master/examples/2D/03_convolution_pyramids) to see how this works. For advance use is possible to overwrite the up/down scaling shaders using `#ifdef CONVOLUTION_PYRAMID_ALGORITHM` and the uniforms:
+* `PYRAMID_[NUMBER]`: perform [Convolution Pyramids](http://leibniz.cs.huji.ac.il/tr/1289.pdf) to the content of a buffer where the result will be stored as `uniform sampler2D u_pyramid[NUMBER]`. Please take a look to [this examples](https://github.com/patriciogonzalezvivo/glslViewer/tree/master/examples/2D/03_convolution_pyramids) to see how this works. For advance use is possible to overwrite the up/down scaling shaders using `#ifdef PYRAMID_ALGORITHM` and the uniforms:
 
 ```glsl
-uniform sampler2D   u_convolutionPyramidTex0;
-uniform sampler2D   u_convolutionPyramidTex1;
-uniform bool        u_convolutionPyramidUpscaling;
+uniform sampler2D   u_pyramidTex0;
+uniform sampler2D   u_pyramidTex1;
+uniform bool        u_pyramidUpscaling;
 ```
 
 ## Render Passes on 3D scenes
