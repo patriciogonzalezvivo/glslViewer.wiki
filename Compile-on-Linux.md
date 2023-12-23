@@ -108,6 +108,23 @@ max_framebuffers=2
 hdmi_force_hotplug=1
 ```
 
+**Note 3:**: If you get this error:
+
+```bash
+Unable to get DRM resources
+Unable to get DRM resources
+Unable to get DRM resources
+Fail to initialize EGL context from display /dev/dri/card0 try another.
+glslViewer: glslViewer/deps/vera/src/window.cpp:645: int vera::initGL(WindowProperties): Assertion `EGL_FALSE != result' failed.
+Aborted
+```
+
+Means it's using the wrong display. Raspberry Pi 4 and up have two of them you need to use the other through the `-d` or `--display` arguments to `/dev/dri/card1`. Like this
+
+```bash
+glslViewer test.frag -d /dev/dri/card1
+```
+
 ## Install GlslViewer as a screenSaver 
 
 Add `GlslScreenSaver` to run at the beginning of your session. Here you have two options:
