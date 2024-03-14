@@ -88,7 +88,7 @@ sudo make install
 
 **Note**: If you are installing in WSL2, other users have pointed to [this article as a useful resource](https://aalonso.dev/blog/how-to-use-gui-apps-in-wsl2-forwarding-x-server-cdj) 
 
-#### For **NO X11** context (uses BROADCOM legacy drivers or GBM on Raspberry PI v4)
+#### For **NO X11** context (uses BROADCOM legacy drivers or DRM on Raspberry PI v4)
 
 ```bash
 mkdir build
@@ -98,7 +98,7 @@ make
 sudo make install
 ```
 
-**Note 1**: Newer RaspberryPi distribution do have BROADCOM drivers but work only on GBM for that use `-DFORCE_GBM=TRUE` instead.
+**Note 1**: Newer RaspberryPi distribution do have BROADCOM drivers but work only on DRM for that use `-DFORCE_DRM=TRUE` instead.
 
 **Note 2**: If you are using GBM make sure on your `/boot/config.txt` you have the following lines present and/or un-commented:
 
