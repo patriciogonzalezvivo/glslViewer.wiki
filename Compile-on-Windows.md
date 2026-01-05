@@ -21,17 +21,20 @@ git submodule update
 cmake .
 ```
 
-This will create a `.sln` solution file which you can open with Visual Studio
+This will create a `.sln` solution file which you can open with Visual Studio.
 
 ## 4. Compile
 
-Once you open the `.sln` solution file on Visual Studio, you can compile it by using `Ctr`+`Shift`+`B`.
+Once you open the `.sln` solution file in Visual Studio, you can compile it by using <kbd>Ctrl+Shift+B</kbd>.
+
+If you use Visual Studio C++ Build Tools, you can compile it by running `cmake --build . --target ALL_BUILD` from the repository root, which builds glslViewer into the repository's `Debug` directory.
 
 ## 5. Install
 
-In order to launch glslViewer anywhere on your system (doesn't matter in which directory you are in the terminal/console) you will need to find the `glslViewer.exe` into a System Path folder.
+To launch glslViewer from any path on your system, move `glslViewer.exe` into a System Path folder.
 
 For that you have two options:
+
 * adding the folder where `glslViewer.exe` is into your System Path [for which you can follow this directions](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/)
 * moving `glslViewer.exe` to an existing System Path folder
 
