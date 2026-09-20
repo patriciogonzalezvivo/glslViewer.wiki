@@ -2,8 +2,25 @@
 
 #### Ubuntu 
 
+Essentials
+
+
 ```bash
-sudo apt install git build-essential cmake xorg-dev libglu1-mesa-dev libncurses5-dev libncursesw5-dev
+sudo apt install git build-essential cmake libncurses5-dev libncursesw5-dev
+```
+
+Then depending on your system
+
+a. X11 
+
+```bash
+sudo apt install xorg-dev libglu1-mesa-dev 
+```
+
+b. Wayland
+
+```bash
+sudo apt install libwayland-dev libxkbcommon-dev libglvnd-dev libegl-dev 
 ```
 
 For video support (using FFMpeg library LIBAV), also do:
